@@ -1,2 +1,3 @@
 # Professional-Statement-
 Professional Statement
+I am a self-driven and adaptable professional with a diverse background in education, business, and digital media. As an online English and geography teacher and founder of BUmedia—a marketing and media company—I bring strong communication skills, leadership, and time management to every project I undertake. My passion for continuous growth has led me to pursue certifications in cybersecurity and data analytics through Google, where I aim to combine my technical development with real-world business insight. I take pride in being a self-taught entrepreneur, committed to excellence, always learning, and steadily building a solid foundation for a future in tech and digital innovation
